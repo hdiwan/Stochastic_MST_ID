@@ -1,3 +1,5 @@
+# NOTE: README file written up using Claude Sonnet 5.5, all other code was done manually and without the use of any generative AI.
+
 # Submodular goal values for MST identification (MATLAB)
 
 Code for the exact goal values $Q_{ID}$ in Table 1 (Appendix E.3) of the paper.
