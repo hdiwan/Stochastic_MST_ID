@@ -1,4 +1,4 @@
-# NOTE: README file written up using Claude Sonnet 5.5, all other code was done manually and without the use of any generative AI.
+** NOTE: README file written up using Claude Sonnet 5.5, all other code was done manually and without the use of any generative AI.
 
 # Submodular goal values for MST identification (MATLAB)
 
