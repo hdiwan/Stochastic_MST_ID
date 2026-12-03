@@ -22,7 +22,7 @@ fprintf('=================================================================\n\n')
 % Phases 2-3 use cert_fn and follow this switch; Phases 0 and 4 are
 % fixed structural checks (see their own notes) and always test
 % mst_certificate_K4 regardless of this setting.
-PROBLEM = 'weight';  % <-- change to 'weight' to switch
+PROBLEM = 'structure';  % <-- change to 'weight' to switch
 
 if strcmp(PROBLEM, 'weight')
     cert_fn = @(b, edges) mst_certificate_weight(b, edges);
